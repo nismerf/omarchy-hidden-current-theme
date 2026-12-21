@@ -2,7 +2,7 @@
 
 A flight through the neon skyline ends in a rooftop garden. Cherry blossoms hang over a pond where three signs cast their reflections.
 
-![Hidden Current with a terminal, the intro open in mpv and Neovim](preview.png)
+![Hidden Current on Omarchy with a rooftop koi pond under cherry blossoms, theme notes in Omawrite, source in Neovim and a frame from the intro in mpv](preview.png)
 
 ## Install the theme
 
