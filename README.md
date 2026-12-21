@@ -2,7 +2,7 @@
 
 A flight through the neon skyline ends in a rooftop garden. Cherry blossoms hang over a pond where three signs cast their reflections.
 
-![Hidden Current with all three activity signals lit, a terminal palette and the theme colors open in an editor](preview.png)
+![Hidden Current with a terminal, the intro open in mpv and Neovim](preview.png)
 
 ## Install the theme
 
@@ -16,7 +16,7 @@ omarchy theme install https://github.com/nismerf/omarchy-hidden-current-theme
 
 The horns on the left glow violet. The hammer on the right lights up amber. The eye over the waterfall shines teal. Watch the reflections and the drifting petals.
 
-The screenshot shows three running jobs. To try the optional signals, download the [complete edition](https://github.com/nismerf/omarchy-hidden-current-theme/releases/latest/download/hidden-current-complete.tar.gz) and unpack it somewhere permanent. A full Git clone also works. The registry installs the base theme separately.
+[See all three signals lit together](activity.png). To try the optional signals, download the [complete edition](https://github.com/nismerf/omarchy-hidden-current-theme/releases/latest/download/hidden-current-complete.tar.gz) and unpack it somewhere permanent. A full Git clone also works. The registry installs the base theme separately.
 
 Use Omarchy Shell with OWE, Quickshell, jq and util-linux. Review the scripts, select Hidden Current and run the following from the extracted folder. The first command installs the plugin once. The rest simulate three overlapping jobs.
 
