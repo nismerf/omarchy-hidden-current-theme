@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+set -eu
+state="$HOME/.local/state/omarchy"
+dir="$HOME/.local/share/nismerf-savers"
+stock=/usr/share/omarchy/bin/omarchy-launch-screensaver
+theme=$(cat "$state/current/theme.name" 2>/dev/null || true)
+case "$theme" in
+  copper-sounding) [[ -s "$dir/$theme/river.py" ]] && command -v foot >/dev/null && command -v python3 >/dev/null || exec "$stock" "$@" ;;
+  hidden-current) [[ -s "$dir/$theme/Pond.qml" ]] && command -v quickshell >/dev/null || exec "$stock" "$@" ;;
+  *) exec "$stock" "$@" ;;
+esac
+case "${1:-}" in
+  --help|-h) echo "$theme screensaver. Move the mouse or press a key to exit."; exit 0 ;;
+  force|--force) ;;
+  '') [[ ! -e "$state/toggles/screensaver-off" ]] || exit 0 ;;
+  *) exec "$stock" "$@" ;;
+esac
+[[ $(timeout 2 omarchy-shell lock isLocked 2>/dev/null) == false ]] || exit 0
+cd "$dir/$theme"
+if [[ $theme == hidden-current ]]; then
+  exec quickshell -n -p "$PWD/Pond.qml"
+else
+  exec foot -c /dev/null -F --app-id=copper-sounding-river -o main.font=monospace:size=8 python3 "$PWD/river.py" --watch-theme
+fi

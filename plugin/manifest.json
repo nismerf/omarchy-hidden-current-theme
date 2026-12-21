@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "nismerf.hidden-current",
+  "version": "1.0.0",
+  "name": "Hidden Current",
+  "author": "nismerf",
+  "description": "Neon crests and falling petals respond to active jobs.",
+  "kinds": [
+    "service"
+  ],
+  "entryPoints": {
+    "service": "Signals.qml"
+  }
+}
