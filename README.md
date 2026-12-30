@@ -32,6 +32,18 @@ To show real activity, put the wrapper in front of the command your agent runs. 
 
 Signals wait for `1-hidden-current.png` to settle. If they stay dark, check `omarchy-shell shell selectedBackground` and `owe status`. To disable them, run `omarchy-plugin-disable nismerf.hidden-current`.
 
+## Behind the lights
+
+[![Familiar. What if a conversation from weeks ago changed the artwork on your desktop today?](.github/familiar.png)](https://github.com/nismerf/omarchy-hidden-current-theme/issues/1)
+
+It did. Watch the teal eye above the waterfall. We once talked about how easily a quiet desktop can be mistaken for a successful build. When we brought that conversation back up with **Familiar**, we changed the last word in the demo from *Finished* to *Idle*. The light tells you the reviewer stopped. You still need the verdict.
+
+We already use Familiar, our privately developed AI companion, on our own Omarchy desktops. We're exploring when it should bring an old lesson into a new project on its own.
+
+[Watch the garden lights (18-second MP4)](https://github.com/nismerf/omarchy-hidden-current-theme/releases/download/v1.0.0/hidden-current-signals.mp4) · Three sample jobs run through the optional hooks. You can try them without Familiar.
+
+**Maybe it’s time you had a Familiar of your own.** [What would you want it to remember?](https://github.com/nismerf/omarchy-hidden-current-theme/issues/1)
+
 ## Optional screensaver
 
 **Koi pond** follows six varieties of koi beneath the surface. It needs a working Qt Quick 3D renderer, Quickshell and matching Qt 6 Quick 3D modules (on Arch, `qt6-quick3d`). Select Hidden Current first. To preview from the complete edition, run the following and press a key to exit.
